@@ -1,0 +1,23 @@
+<snippet>
+    <content><![CDATA[
+"""
+https://fastapi.tiangolo.com/tutorial/first-steps/
+% pip install "fastapi[standard]"
+% fastapi dev main.py
+"""
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+
+@app.get("/")
+async def root():
+    return {"message": "Hello World"}
+
+]]></content>
+    <!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+    <tabTrigger>fastapi-demo</tabTrigger>
+    <!-- Optional: Set a scope to limit where the snippet will trigger -->
+    <scope>source.python</scope>
+</snippet>

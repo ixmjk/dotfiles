@@ -1,0 +1,47 @@
+{
+    "theme": "Default Dark.sublime-theme",
+    "color_scheme": "Mariana.sublime-color-scheme",
+
+    // "font_face": "Cascadia Mono NF",
+    "font_face": "Fira Code",
+    "font_size": 11,
+    "font_options": [
+        "no_bold",
+        "no_italic",
+        "no_liga",
+        "no_clig",
+        "no_calt",
+    ],
+    "line_padding_top": 2,
+    "line_padding_bottom": 2,
+
+    // "mini_diff": false,
+    "word_wrap": false,
+    "drag_text": false,
+    "preview_on_click": false,
+    "show_definitions": false,
+    "show_errors_inline": false,
+
+    "show_encoding": true,
+    "show_line_endings": true,
+
+    "translate_tabs_to_spaces": true,
+    // "ensure_newline_at_eof_on_save": true,
+    "trim_trailing_white_space_on_save": "all",
+
+    "ignored_packages":
+    [
+		"Vintage",
+    ],
+
+    "tab_completion": false,
+    "index_files": true,
+
+    "folder_exclude_patterns": [],
+    "file_exclude_patterns": [],
+
+    "sidebar_on_right": true,
+    "in_process_packages":
+    [
+    ],
+}

@@ -1,0 +1,4 @@
+{
+    "cmd": ["java", "$file"],
+    "selector": "source.java"
+}

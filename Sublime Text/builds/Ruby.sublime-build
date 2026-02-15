@@ -1,0 +1,4 @@
+{
+    "cmd": ["ruby", "$file"],
+    "selector": "source.ruby"
+}

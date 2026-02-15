@@ -1,0 +1,129 @@
+{
+  /* Theme */
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Visual Studio Dark",
+  /* Font */
+  // "editor.fontFamily": "Cascadia Mono NF",
+  // "editor.fontFamily": "Consolas",
+  "editor.fontFamily": "Fira Code",
+  "editor.fontLigatures": false,
+  "editor.lineHeight": 22,
+  // "terminal.integrated.fontFamily": "Cascadia Mono NF",
+  // "terminal.integrated.fontFamily": "Consolas",
+  "terminal.integrated.fontFamily": "Fira Code",
+  "terminal.integrated.fontLigatures.enabled": false,
+  "terminal.integrated.lineHeight": 1.2,
+  // "editor.fontSize": 15,
+  // "terminal.integrated.fontSize": 16,
+  /* Visual */
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.sideBar.location": "right",
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  // "editor.minimap.enabled": false,
+  "editor.minimap.renderCharacters": false,
+  "editor.wordWrap": "on",
+  // "editor.bracketPairColorization.enabled": false,
+  /* Visual: Smooth */
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "workbench.list.smoothScrolling": true,
+  "terminal.integrated.smoothScrolling": true,
+  /* Visual: Cursor */
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorBlinking": true,
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "blink",
+  /* Settings */
+  "workbench.settings.editor": "json",
+  "workbench.settings.useSplitJSON": true,
+  "workbench.settings.openDefaultSettings": true,
+  "workbench.settings.openDefaultKeybindings": true,
+  /* Files */
+  "editor.insertSpaces": true,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  /* Misc */
+  "security.workspace.trust.enabled": false,
+  "extensions.ignoreRecommendations": true,
+  "explorer.compactFolders": false,
+  "window.restoreWindows": "none",
+  "workbench.editor.enablePreview": false,
+  "workbench.startupEditor": "none",
+  "editor.lightbulb.enabled": "off",
+  "editor.dragAndDrop": false,
+  "editor.accessibilitySupport": "off",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.parameterHints.enabled": false,
+  "editor.tabCompletion": "on",
+  /* Sticky Scroll */
+  "editor.stickyScroll.enabled": false,
+  "workbench.tree.enableStickyScroll": false,
+  "terminal.integrated.stickyScroll.enabled": false,
+  /* Extension: Code Runner */
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.ignoreSelection": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.showExecutionMessage": true,
+  "code-runner.runInTerminal": true,
+  /* Extension: GitLens */
+  "gitlens.codeLens.enabled": false,
+  /* Extension: Prettier */
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  /* Extension: Codeium */
+  "codeium.enableCodeLens": false,
+  "codeium.enableConfig": {
+    "*": false
+  },
+  /*
+  Python
+  https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff
+  */
+  "python.defaultInterpreterPath": "C:\\ProgramData\\anaconda3\\python.exe",
+  "python.locator": "js",
+  "ruff.nativeServer": "on",
+  "ruff.configuration": {
+    "line-length": 120
+  },
+  "[python]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      // "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.rulers": [79]
+  },
+  /*
+  Dart
+  Recommended Settings
+  https://dartcode.org/docs/recommended-settings/
+  */
+  "debug.internalConsoleOptions": "openOnSessionStart",
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [80],
+    "editor.selectionHighlight": false,
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  /* Extension: Supermaven */
+  "supermaven.enable": {
+    // "*": false
+  },
+  /* Extension: LaTeX Workshop */
+  "[latex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop",
+    "editor.formatOnSave": true
+  },
+  "latex-workshop.formatting.latex": "latexindent",
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "latex-workshop.view.pdf.viewer": "tab",
+  /* Extension: Jupyter */
+  "notebook.output.textLineLimit": 10000,
+  /* Other */
+  "extensions.autoUpdate": true,
+  "git.enableSmartCommit": true,
+}

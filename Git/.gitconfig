@@ -1,0 +1,8 @@
+[user]
+	name = Amirreza Akbari
+	email = amirakb79@gmail.com
+[core]
+	editor = subl --wait
+	autocrlf = true
+[credential "helperselector"]
+	selected = manager

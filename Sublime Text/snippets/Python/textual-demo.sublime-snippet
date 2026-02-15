@@ -1,0 +1,100 @@
+<snippet>
+    <content><![CDATA[
+from textual.app import App
+from textual.containers import Vertical
+from textual.screen import Screen
+from textual.widgets import Button, Footer, Header, Input, Label
+
+
+class RegisterScreen(Screen):
+    def compose(self):
+        yield Header(show_clock=True)
+        yield Footer()
+
+        yield Vertical(
+            Label("Register"),
+            Input(placeholder="First name", id="input_first_name"),
+            Input(placeholder="Last name", id="input_last_name"),
+            Button("Submit", id="button_submit"),
+            Button("Already have an account? Login", id="button_login"),
+        )
+
+    def on_mount(self):
+        self.input_first_name = self.query_one("#input_first_name", Input)
+        self.input_last_name = self.query_one("#input_last_name", Input)
+
+    def on_button_pressed(self, event: Button.Pressed):
+        if event.button.id == "button_submit":
+            self.action_submit()
+        if event.button.id == "button_login":
+            self.app.pop_screen()
+
+    def action_submit(self):
+        self.notify(
+            title="Account created!",
+            message=f"Welcome {self.input_first_name.value} {self.input_last_name.value}!",
+        )
+
+        self.input_first_name.clear()
+        self.input_last_name.clear()
+
+        self.app.pop_screen()
+
+
+class LoginScreen(Screen):
+    def compose(self):
+        yield Header(show_clock=True)
+        yield Footer()
+
+        yield Vertical(
+            Label("Login"),
+            Input(placeholder="Username", id="input_username"),
+            Input(placeholder="Password", password=True, id="input_password"),
+            Button("Submit", id="button_submit"),
+            Button("Don't have an account? Register", id="button_register"),
+        )
+
+    def on_mount(self):
+        self.input_username = self.query_one("#input_username", Input)
+        self.input_password = self.query_one("#input_password", Input)
+
+    def on_button_pressed(self, event: Button.Pressed):
+        if event.button.id == "button_submit":
+            self.action_submit()
+        elif event.button.id == "button_register":
+            self.app.push_screen("register_screen")
+
+    def action_submit(self):
+        self.notify(
+            title="Logged in!",
+            message=f"username: {self.input_username.value}\npassword: {self.input_password.value}",
+        )
+
+        self.input_username.clear()
+        self.input_password.clear()
+
+
+class MyApp(App):
+    SCREENS = {
+        "login_screen": LoginScreen,
+        "register_screen": RegisterScreen,
+    }
+
+    def on_mount(self):
+        self.push_screen("login_screen")
+
+
+def main():
+    app = MyApp()
+    app.run()
+
+
+if __name__ == "__main__":
+    main()
+
+]]></content>
+    <!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+    <tabTrigger>textual-demo</tabTrigger>
+    <!-- Optional: Set a scope to limit where the snippet will trigger -->
+    <scope>source.python</scope>
+</snippet>

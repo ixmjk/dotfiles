@@ -1,0 +1,48 @@
+<snippet>
+    <content><![CDATA[
+import tkinter as tk
+
+
+class Application(tk.Tk):
+    def __init__(self):
+        super().__init__()
+
+        self.title("Tkinter Demo")
+        self.geometry("300x200")
+
+        self.label_title = tk.Label(self, text="Tkinter Demo Home Page")
+        self.label_title.pack()
+
+        self.entry_username = tk.Entry(self)
+        self.entry_username.pack()
+
+        self.entry_password = tk.Entry(self, show="*")
+        self.entry_password.pack()
+
+        self.button_login = tk.Button(self, text="Login", command=self.login)
+        self.button_login.pack()
+
+    def login(self):
+        username = self.entry_username.get()
+        password = self.entry_password.get()
+
+        print(f"username={username}, password={password}")
+
+        self.entry_username.delete(0, tk.END)
+        self.entry_password.delete(0, tk.END)
+
+
+def main():
+    app = Application()
+    app.mainloop()
+
+
+if __name__ == "__main__":
+    main()
+
+]]></content>
+    <!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+    <tabTrigger>tkinter-demo</tabTrigger>
+    <!-- Optional: Set a scope to limit where the snippet will trigger -->
+    <scope>source.python</scope>
+</snippet>

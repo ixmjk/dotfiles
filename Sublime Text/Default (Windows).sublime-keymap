@@ -1,0 +1,68 @@
+[
+    /* VSCode */
+    {
+        "keys": ["ctrl+k", "ctrl+w"],
+        "command": "close_all"
+    },
+    {
+        "keys": ["alt+up"],
+        "command": "swap_line_up"
+    },
+    {
+        "keys": ["alt+down"],
+        "command": "swap_line_down"
+    },
+    {
+        "keys": ["ctrl+k", "f"],
+        "command": "close_folder_list"
+    },
+    {
+        "keys": ["ctrl+k", "ctrl+o"],
+        "command": "prompt_open_folder"
+    },
+    {
+        "keys": ["ctrl+,"],
+        "command": "edit_settings",
+        "args":
+        {
+            "base_file": "${packages}/Default/Preferences.sublime-settings"
+        }
+    },
+    {
+        "keys": ["ctrl+k", "ctrl+s"],
+        "command": "edit_settings",
+        "args":
+        {
+            "base_file": "${packages}/Default/Default ($platform).sublime-keymap"
+        }
+    },
+    {
+        "keys": ["f2"],
+        "command": "lsp_symbol_rename",
+        "context":
+        [
+            {
+                "key": "lsp.session_with_capability",
+                "operand": "renameProvider"
+            }
+        ]
+    },
+    /* Terminal */
+    {
+        "keys": ["ctrl+shift+t"],
+        "command": "open_terminal"
+    },
+    {
+        "keys": ["ctrl+shift+alt+t"],
+        "command": "open_terminal_project_folder"
+    },
+    /* Other */
+    {
+        "keys": ["ctrl+shift+o"],
+        "command": "open_dir",
+        "args":
+        {
+            "dir": "$packages/User"
+        }
+    },
+]

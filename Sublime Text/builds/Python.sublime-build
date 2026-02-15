@@ -1,0 +1,4 @@
+{
+    "cmd": ["python", "-u", "$file"],
+    "selector": "source.python"
+}

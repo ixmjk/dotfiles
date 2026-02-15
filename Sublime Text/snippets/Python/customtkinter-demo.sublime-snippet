@@ -1,0 +1,64 @@
+<snippet>
+    <content><![CDATA[
+import customtkinter as ctk
+
+
+class Application(ctk.CTk):
+    def __init__(self):
+        super().__init__()
+
+        self.title("CustomTkinter Demo")
+        self.geometry("300x200")
+
+        self.label_title = ctk.CTkLabel(
+            self,
+            text="CustomTkinter Demo Home Page",
+        )
+        self.label_title.pack()
+
+        self.entry_username = ctk.CTkEntry(
+            self,
+            placeholder_text="Username",
+        )
+        self.entry_username.pack()
+
+        self.entry_password = ctk.CTkEntry(
+            self,
+            placeholder_text="Password",
+            show="*",
+        )
+        self.entry_password.pack()
+
+        self.button_login = ctk.CTkButton(
+            self,
+            text="Login",
+            command=self.login,
+        )
+        self.button_login.pack()
+
+    def login(self):
+        username = self.entry_username.get()
+        password = self.entry_password.get()
+
+        print(f"username={username}, password={password}")
+
+        self.entry_username.delete(0, ctk.END)
+        self.entry_password.delete(0, ctk.END)
+
+
+def main():
+    ctk.set_appearance_mode("System")
+    ctk.set_default_color_theme("blue")
+    app = Application()
+    app.mainloop()
+
+
+if __name__ == "__main__":
+    main()
+
+]]></content>
+    <!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+    <tabTrigger>customtkinter-demo</tabTrigger>
+    <!-- Optional: Set a scope to limit where the snippet will trigger -->
+    <scope>source.python</scope>
+</snippet>

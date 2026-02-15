@@ -1,0 +1,71 @@
+// Place your key bindings in this file to override the defaultsauto[]
+[
+  // https://code.visualstudio.com/docs/configure/keybindings#_running-multiple-commands
+  /* Redefined */
+  {
+    "key": "ctrl+k ctrl+s",
+    "command": "workbench.action.openGlobalKeybindingsFile"
+  },
+  {
+    "key": "ctrl+q",
+    "command": "workbench.action.openView"
+  },
+  {
+    "key": "ctrl+k ctrl+w",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "workbench.action.closeAllEditors",
+        "workbench.action.closeSidebar",
+        "workbench.action.closePanel"
+      ]
+    }
+  },
+  /* Sublime Text */
+  {
+    "key": "ctrl+numpad_add",
+    "command": "editor.action.fontZoomIn"
+  },
+  {
+    "key": "ctrl+numpad_subtract",
+    "command": "editor.action.fontZoomOut"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "code-runner.run"
+  },
+  {
+    "key": "ctrl+pausebreak",
+    "command": "code-runner.stop"
+  },
+  {
+    "key": "ctrl+k ctrl+b",
+    "command": "workbench.action.toggleSidebarVisibility"
+  },
+  /* PyCharm */
+  {
+    "key": "shift shift",
+    "command": "workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+shift+numpad_add",
+    "command": "editor.unfoldAll"
+  },
+  {
+    "key": "ctrl+shift+numpad_subtract",
+    "command": "editor.foldAll"
+  },
+  {
+    "key": "ctrl+alt+l",
+    "command": "editor.action.format"
+  },
+  /* Custom */
+  {
+    "key": "ctrl+alt+shift+r",
+    "command": "workbench.action.reloadWindow"
+  },
+  {
+    "key": "ctrl+shift+pausebreak",
+    "command": "workbench.action.terminal.killAll"
+  },
+]
